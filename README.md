@@ -50,7 +50,7 @@ Explore a magical world, navigate dangerous obstacles, collect glowing spirits, 
 
 **Current Status:** Coming Soon
 
-### Ripple Bloom
+### Pond.IO
 
 **Platform:** Android / Mobile  
 **Genre:** Ripple Based Grid Puzzle Game 
